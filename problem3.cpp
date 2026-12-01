@@ -5,7 +5,7 @@ using namespace std;
 
 FullName::FullName(const char* t, const char* f, char g, const char* l, const char* h)
 {
-    int i = 0;
+    int i{};
 
     while (t[i] != '\0')
     {
@@ -43,7 +43,7 @@ FullName::FullName(const char* t, const char* f, char g, const char* l, const ch
 
 FullName::FullName(const FullName& obj)
 {
-    int i = 0;
+    int i{};
 
     while (obj.title[i] != '\0')
     {
@@ -81,7 +81,7 @@ FullName::FullName(const FullName& obj)
 
 void FullName::setHonour(const char* h)
 {
-    int i = 0;
+    int i{};
 
     while (h[i] != '\0')
     {
