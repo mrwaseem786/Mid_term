@@ -1,0 +1,28 @@
+#ifndef PROBLEM1_H
+#define PROBLEM1_H
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Name {
+private:
+    string first;
+    char middle;
+    string last;
+
+public:
+   
+    Name(const string& first, char middle, const string& last);
+
+
+    Name(const Name& obj);
+
+    
+    Name& operator=(const Name& obj);
+
+    
+    void print() const;
+};
+
+#endif
