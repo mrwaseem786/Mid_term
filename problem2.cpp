@@ -5,8 +5,7 @@ using namespace std;
 
 TitleName::TitleName(const char* f, char g, const char* l)
 {
-    int i = 0;
-
+    int i{};
     while (f[i] != '\0')
     {
         firstName[i] = f[i];
@@ -29,7 +28,7 @@ TitleName::TitleName(const char* f, char g, const char* l)
 
 TitleName::TitleName(const TitleName& obj)
 {
-    int i = 0;
+    int i {};
 
     while (obj.title[i] != '\0')
     {
@@ -59,7 +58,7 @@ TitleName::TitleName(const TitleName& obj)
 
 void TitleName::setTitle(const char* t)
 {
-    int i = 0;
+    int i {};
 
     while (t[i] != '\0')
     {
